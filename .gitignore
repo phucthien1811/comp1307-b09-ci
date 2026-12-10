@@ -1,0 +1,7 @@
+java/edureg-java/target/
+java/edureg-java/.idea/
+*.iml
+dotnet/**/bin/
+dotnet/**/obj/
+dotnet/**/TestResults/
+logs/
