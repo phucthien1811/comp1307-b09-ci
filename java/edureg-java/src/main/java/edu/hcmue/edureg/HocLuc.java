@@ -7,7 +7,7 @@ public final class HocLuc {
     public static String xepLoaiHocLuc(double diemTB4) {
         if (diemTB4 < 0 || diemTB4 > 4) return "Không hợp lệ";
         String kq;
-        if (diemTB4 >= 3.6) kq = "Xuất sắc";
+        if (diemTB4 > 3.6) kq = "Xuất sắc";
         else if (diemTB4 >= 3.2) kq = "Giỏi";
         else if (diemTB4 >= 2.5) kq = "Khá";
         else if (diemTB4 >= 2.0) kq = "Trung bình";
